@@ -1,3 +1,5 @@
+![Logo](gemini.png)
+
 # TESS Işık Eğrisi İndirme Aracı
 
 TESS (Transiting Exoplanet Survey Satellite) verilerini sağlanan MAST sunucularından aramanızı, grafik üzerinden incelemenizi ve toplu şekilde bilgisayarınıza indirmenizi sağlayan masaüstü bir araçtır.
